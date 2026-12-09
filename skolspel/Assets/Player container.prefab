@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2171939912856264869}
-  - component: {fileID: 2176397794069010803}
   m_Layer: 0
   m_Name: Camera Arm
   m_TagString: Untagged
@@ -29,26 +28,9 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 4496141569979865851}
+  m_Children: []
   m_Father: {fileID: 5106479096808103900}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2176397794069010803
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 771892531371438497}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 96bddbf6835267e46ad9c3dc34ae6748, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CameraRotation
-  playertransform: {fileID: 8835909095924791160}
-  controls: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  rotationspeed: 0.1
-  smoothness: 0
 --- !u!1 &1032083582867014880
 GameObject:
   m_ObjectHideFlags: 0
@@ -285,7 +267,8 @@ GameObject:
   - component: {fileID: 342778832986978259}
   - component: {fileID: 4811717775800499955}
   - component: {fileID: 6346260928278552270}
-  - component: {fileID: 5653150116157000655}
+  - component: {fileID: 1078442321347927270}
+  - component: {fileID: 5229199190905368537}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -306,7 +289,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2171939912856264869}
+  m_Father: {fileID: 5106479096808103900}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!20 &342778832986978259
 Camera:
@@ -411,20 +394,40 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!114 &5653150116157000655
+--- !u!114 &1078442321347927270
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2023608094644187020}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c828cb75aee5a7545b870bc818a1dcf2, type: 3}
+  m_Script: {fileID: 11500000, guid: 96bddbf6835267e46ad9c3dc34ae6748, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  Player: {fileID: 0}
-  offset: {x: 0, y: 2, z: -4}
+  m_EditorClassIdentifier: Assembly-CSharp::CameraRotation
+  playertransform: {fileID: 8835909095924791160}
+  controls: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  rotationspeed: 0.1
+  smoothness: 0
+--- !u!114 &5229199190905368537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023608094644187020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61f569429482ac6428e59b306690e47b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Door_interaction
+  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  mask:
+    serializedVersion: 2
+    m_Bits: 8
+  button: {fileID: 0}
+  door: {fileID: 0}
 --- !u!1 &2340906781407464123
 GameObject:
   m_ObjectHideFlags: 0
@@ -793,6 +796,7 @@ Transform:
   m_Children:
   - {fileID: 8835909095924791160}
   - {fileID: 2171939912856264869}
+  - {fileID: 4496141569979865851}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5546222162216209157
@@ -1254,7 +1258,6 @@ GameObject:
   - component: {fileID: 7516653946844198965}
   - component: {fileID: 4046355276708956190}
   - component: {fileID: 5863415138209718700}
-  - component: {fileID: 4717198036641666986}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1378,19 +1381,3 @@ MonoBehaviour:
   controls: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   speed: 15
   smoothness: 10
---- !u!114 &4717198036641666986
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7900063513586479931}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61f569429482ac6428e59b306690e47b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door_interaction
-  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  mask:
-    serializedVersion: 2
-    m_Bits: 8

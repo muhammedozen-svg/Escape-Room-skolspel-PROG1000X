@@ -22,7 +22,7 @@ public class CameraRotation : MonoBehaviour
         
         angles.y += input.x;
         angles.x += -input.y;
-        angles.x = Mathf.Clamp(angles.x, -18, 90);
+        angles.x = Mathf.Clamp(angles.x, -90, 90);
 
         Vector3 camerarotation = new Vector3(angles.x, angles.y, 0f);
         Vector3 playerrotation = new Vector3(0f, angles.y, 0f);
@@ -30,7 +30,8 @@ public class CameraRotation : MonoBehaviour
         playertransform.rotation = Quaternion.Euler(playerrotation);
         transform.localRotation = Quaternion.Euler(camerarotation);
 
-        transform.position = Vector3.Lerp(transform.position, playertransform.position, smoothness * Time.deltaTime);
+        Vector3 offset = new Vector3(0, 2, 0);
+        transform.position = (playertransform.position + offset);
 
     }
 }

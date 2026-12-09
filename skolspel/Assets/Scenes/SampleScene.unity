@@ -441,6 +441,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5229199190905368537, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: door
+      value: 
+      objectReference: {fileID: 1276990878}
+    - target: {fileID: 5229199190905368537, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: button
+      value: 
+      objectReference: {fileID: 991006150}
     - target: {fileID: 7959173491725416709, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: rotationspeed
       value: 0.1
@@ -452,10 +460,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7900063513586479931, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2094662025}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
 --- !u!1 &535144418
 GameObject:
@@ -617,6 +622,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &991006150 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7178956037270911726, guid: 4688c104754bb9f4f97eeb36da54ac1c, type: 3}
+  m_PrefabInstance: {fileID: 7054755278266912133}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1050625791
 GameObject:
   m_ObjectHideFlags: 0
@@ -952,6 +962,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!4 &1276990878 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1685334090834699667, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
+  m_PrefabInstance: {fileID: 2009771958346146745}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1393779460
 GameObject:
   m_ObjectHideFlags: 0
@@ -1285,27 +1300,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2094662019 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7900063513586479931, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
-  m_PrefabInstance: {fileID: 515441426}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2094662025
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2094662019}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61f569429482ac6428e59b306690e47b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Door_interaction
-  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  mask:
-    serializedVersion: 2
-    m_Bits: 40
 --- !u!1001 &2009771958346146745
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1332,7 +1326,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1685334090834699667, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.078
+      value: 0.98
       objectReference: {fileID: 0}
     - target: {fileID: 1685334090834699667, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1368,7 +1362,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6593419388808523912, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
       propertyPath: m_Name
-      value: door
+      value: doorhinge
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
