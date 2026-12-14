@@ -444,11 +444,15 @@ PrefabInstance:
     - target: {fileID: 5229199190905368537, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: door
       value: 
-      objectReference: {fileID: 1276990878}
+      objectReference: {fileID: 1276990881}
     - target: {fileID: 5229199190905368537, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: button
       value: 
       objectReference: {fileID: 991006150}
+    - target: {fileID: 5229199190905368537, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: buttonspeed
+      value: 0.01
+      objectReference: {fileID: 0}
     - target: {fileID: 7959173491725416709, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: rotationspeed
       value: 0.1
@@ -622,6 +626,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &925154656 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6593419388808523912, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
+  m_PrefabInstance: {fileID: 2009771958346146745}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &991006150 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7178956037270911726, guid: 4688c104754bb9f4f97eeb36da54ac1c, type: 3}
@@ -962,11 +971,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
---- !u!4 &1276990878 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1685334090834699667, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
-  m_PrefabInstance: {fileID: 2009771958346146745}
+--- !u!114 &1276990881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 925154656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db5ee1f074350a84f944c61ab3f0ef88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::opencloseDoor
+  dooropen: 0
+  doorswingspeed: 0
 --- !u!1 &1393779460
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,7 +1385,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6593419388808523912, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1276990881}
   m_SourcePrefab: {fileID: 100100000, guid: 94a5208ad48993448ac14900c2ab71cb, type: 3}
 --- !u!1001 &7054755278266912133
 PrefabInstance:
