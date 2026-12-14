@@ -6,7 +6,6 @@ public class CameraRotation : MonoBehaviour
     [SerializeField] private Transform playertransform;
     [SerializeField] private InputActionReference controls;
     [SerializeField] private float rotationspeed;
-    [SerializeField] private float smoothness;
 
 
     
