@@ -6,6 +6,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private InputActionReference controls;
     [SerializeField] private float speed;
     [SerializeField] private float smoothness;
+    [SerializeField] private CharacterController charController;
 
 
     private float currentspeedX = 0f;
@@ -25,7 +26,8 @@ public class PlayerMovement : MonoBehaviour
         currentspeedX = Mathf.Lerp(currentspeedX, input.x, smoothness * Time.deltaTime);
         currentspeedY = Mathf.Lerp(currentspeedY, input.y, smoothness * Time.deltaTime);
         
-        transform.Translate(currentspeedX, 0, currentspeedY);
+        Vector3 motion = transform.forward * currentspeedY + transform.right * currentspeedX;
+        charController.Move(motion);
        
     }
 }

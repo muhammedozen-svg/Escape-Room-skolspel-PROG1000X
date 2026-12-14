@@ -357,6 +357,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!143 &420821253 stripped
+CharacterController:
+  m_CorrespondingSourceObject: {fileID: 821861171370923773, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+  m_PrefabInstance: {fileID: 515441426}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &515441426
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -376,6 +381,18 @@ PrefabInstance:
     - target: {fileID: 2176397794069010803, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: smoothness
       value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496141569979865851, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496141569979865851, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496141569979865851, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4496141569979865851, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: m_LocalRotation.w
@@ -403,7 +420,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5106479096808103900, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 3.41
       objectReference: {fileID: 0}
     - target: {fileID: 5106479096808103900, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: m_LocalPosition.y
@@ -453,6 +470,10 @@ PrefabInstance:
       propertyPath: buttonspeed
       value: 0.01
       objectReference: {fileID: 0}
+    - target: {fileID: 5863415138209718700, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
+      propertyPath: charController
+      value: 
+      objectReference: {fileID: 420821253}
     - target: {fileID: 7959173491725416709, guid: 875d1bd85a59d374196414836e9ce083, type: 3}
       propertyPath: rotationspeed
       value: 0.1
@@ -984,7 +1005,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::opencloseDoor
   dooropen: 0
-  doorswingspeed: 0
+  rotationspeed: 0
 --- !u!1 &1393779460
 GameObject:
   m_ObjectHideFlags: 0

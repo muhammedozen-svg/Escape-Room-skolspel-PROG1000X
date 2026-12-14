@@ -3,12 +3,17 @@ using UnityEngine;
 public class opencloseDoor : MonoBehaviour
 {
     public bool dooropen = false;
-    [SerializeField] float doorswingspeed;
+    [SerializeField] float rotationspeed;
+
+    Vector3 swing = new Vector3(0f, 0f, 0f);
     void Update()
     {
-        
-        Vector3 doorrotation = new Vector3(0f, doorswingspeed, 0f);
-
-        transform.rotation = Quaternion.Euler(0f, 270f, 0f);
+        // 270f
+        if (dooropen && transform.rotation != Quaternion.Euler(0f, -90f, 0f))
+        {
+            Debug.Log ("not it");
+            swing.y += -2;
+            transform.rotation = Quaternion.Euler(swing);
+        }
     }
 }
